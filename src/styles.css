@@ -16,9 +16,7 @@
   --lime-deep: #b8d84a;
   --blue: #2447c6;
   --red: #b84035;
-  --red-soft: #fae8e4;
   --green: #157058;
-  --green-soft: #e1f1ea;
   --amber: #935707;
   --amber-soft: #faefd8;
   --font-display: 'Bricolage Grotesque Variable', 'Trebuchet MS', sans-serif;
@@ -1541,7 +1539,7 @@ svg {
 
 .choice.is-selected {
   border-color: var(--ink);
-  background: #f3f8f2;
+  background: #fff;
 }
 
 .choice.is-correct {
@@ -1689,11 +1687,11 @@ svg {
 }
 
 .feedback.is-correct {
-  border-top: 8px solid var(--green);
+  border-top: 3px solid var(--green);
 }
 
 .feedback.is-wrong {
-  border-top: 8px solid var(--red);
+  border-top: 3px solid var(--red);
 }
 
 .feedback-head {
@@ -1714,10 +1712,8 @@ svg {
 
 .feedback-diagnosis {
   margin-bottom: 16px;
-  padding: 11px 13px;
-  border-left: 3px solid var(--red);
-  border-radius: 0 10px 10px 0;
-  background: var(--red-soft);
+  padding: 4px 0 4px 12px;
+  border-left: 2px solid var(--red);
 }
 
 .diagnosis-label,
@@ -2042,7 +2038,7 @@ svg {
 
 .exam-timer.is-low {
   border-color: var(--red);
-  background: var(--red-soft);
+  background: var(--surface);
   color: var(--red);
 }
 
@@ -2208,7 +2204,7 @@ svg {
   width: 10px;
   height: 10px;
   border: 1.5px solid var(--ink);
-  border-radius: 50%;
+  border-radius: 2px;
   background: var(--lime);
 }
 
@@ -2245,7 +2241,6 @@ svg {
 
 .legend-swatch--flag {
   border-color: var(--ink);
-  border-radius: 50%;
   background: var(--lime);
 }
 
